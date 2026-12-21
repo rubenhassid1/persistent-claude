@@ -1,11 +1,13 @@
 {
-  "name": "persistent-claude",
+  "name": "howtoai-56",
   "description": "/56: Claude keeps working until the job is done.",
-  "owner": { "name": "Ruben Hassid (How to AI)" },
+  "owner": {
+    "name": "Ruben Hassid (How to AI)"
+  },
   "plugins": [
     {
-      "name": "persistent-claude",
-      "source": "./plugins/persistent-claude",
+      "name": "56",
+      "source": "./plugins/56",
       "description": "Persistent mode for Claude. Type /56 and one big job: Claude agrees on what done means, then works in rounds until every point is proven."
     }
   ]

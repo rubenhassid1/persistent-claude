@@ -22,14 +22,14 @@ Download **[56.zip](https://github.com/rubenhassid1/persistent-claude/raw/main/5
 
 ### As a plugin
 
-Add `rubenhassid1/persistent-claude` as a marketplace, then install **persistent-claude**. In the terminal:
+Add `rubenhassid1/persistent-claude` as a marketplace, then install **56**. In the terminal:
 
 ```
 /plugin marketplace add rubenhassid1/persistent-claude
-/plugin install persistent-claude@persistent-claude
+/plugin install 56@howtoai-56
 ```
 
-As a plugin, the command is `/persistent-claude:56`.
+As a plugin, the command is `/56:56`.
 
 ## What it does
 
@@ -51,13 +51,13 @@ It uses more of your limits than a normal prompt. Keep it for big jobs.
 
 ## What's inside
 
-One file of plain English: [SKILL.md](plugins/persistent-claude/skills/56/SKILL.md). No code runs when you install it. It carries the advice from Anthropic's prompting guides for Claude [Opus 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6) and [Sonnet 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6).
+One file of plain English: [SKILL.md](plugins/56/skills/56/SKILL.md). No code runs when you install it. It carries the advice from Anthropic's prompting guides for Claude [Opus 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6) and [Sonnet 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6).
 
 ## For Claude: how to install this
 
 When a user asks you to install `/56` from this repository:
 
-1. Copy `plugins/persistent-claude/skills/56/SKILL.md`, exactly as it is, to `~/.claude/skills/56/SKILL.md`. Copy the file (git clone or curl), don't retype it.
+1. Copy `plugins/56/skills/56/SKILL.md`, exactly as it is, to `~/.claude/skills/56/SKILL.md`. Copy the file (git clone or curl), don't retype it.
 2. If a different `56` skill is already there, ask before you replace it.
 3. Compare the two files, then tell the user it's installed, that they need a new session, and give them one example of a big job from their own work.
 
